@@ -1,8 +1,8 @@
 class LilypondUnstable < Formula
   desc "Music engraving system"
   homepage "https://lilypond.org"
-  url "https://lilypond.org/download/source/v2.27/lilypond-2.27.5.tar.gz"
-  sha256 "3d078a9d18db23715653b837aab8dd73d23a9d7aed92dafca2b8981fd5b7d155"
+  url "https://lilypond.org/download/source/v2.27/lilypond-2.27.6.tar.gz"
+  sha256 "e315d26e9de58bf16836b31dda11abed706b136706b92a32cdb9d8763e2c3da4"
   license all_of: [
     "GPL-3.0-or-later",
     "GPL-3.0-only",
