@@ -15,9 +15,9 @@ class LilypondUnstable < Formula
   ]
 
   bottle do
-    root_url "https://github.com/nwhetsell/homebrew-lilypond/releases/download/lilypond-unstable-2.27.5"
-    sha256 arm64_tahoe:   "8465cfd9ce46b7f9dddfd7fb6ad86b99ecd98fa2d89b008bd7f7ba9b06c6233d"
-    sha256 arm64_sequoia: "57bc47f10226d44789a36f1e292fd2783959e9ed7f49b341a697c84fd134fefd"
+    root_url "https://github.com/nwhetsell/homebrew-lilypond/releases/download/lilypond-unstable-2.27.6"
+    sha256 arm64_tahoe:  "cb4de223251153eff8208e160f708194ebdc0a518a20a107d12b55a87ef04dc7"
+    sha256 x86_64_linux: "28abd2f0a3d7377594e74ead06b64703f3ff70cb9347b5d7506d477f80a1c9a7"
   end
 
   head do
